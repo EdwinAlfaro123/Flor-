@@ -1,4 +1,4 @@
-# Creative Code Reels ✨
+# Creative Code Reel ✨
 
 Source code for the creative-coding reels on **Arpita Tech AI** (Instagram).
 

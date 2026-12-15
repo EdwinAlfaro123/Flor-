@@ -1,0 +1,17 @@
+nombre: Desplegar en GitHub Pages
+
+on:
+
+push:
+
+brams: ["main"] # Si tu rama principal se llama "master", cámbialo aquí
+
+permissions:
+
+contents: read
+pages: write
+id-token: write
+
+jobs:
+
+build-
